@@ -1,4 +1,5 @@
 ---
+import GAcounter from "../components/GA.astro";
 import MainHead from "../components/MainHead.astro";
 import Header from "../components/Header.astro";
 import Hero from "../components/Hero.astro";
@@ -14,6 +15,7 @@ const { title, description } = Astro.props;
 
 <html lang="en">
   <head>
+    <GAcounter />
     <MainHead title={title} description={description} />
   </head>
 
